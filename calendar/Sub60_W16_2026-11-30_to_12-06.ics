@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sub60//Week 16 Training//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sub60 Week 16
+BEGIN:VEVENT
+UID:sub60-w16d1-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:W16D1 | Rest | 0 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nFull recovery after FTP test. Optional
+  5–10 min gentle symptom-free mobility. No aggressive calf stretching or
+  deep tissue work.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w16d2-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:W16D2 | Bike tempo + Strength A | 105 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nBIKE — 75 min\n10 min 105–125 W\, 
+ 80–85 rpm\n5 min 125–155 W\, 85–90 rpm\n3 × 8 min 168–179 W (80
+ –85% FTP)\, 80–90 rpm\; 4 min 110–125 W\, 80–85 rpm between interv
+ als\n18 min 125–145 W\, 80–90 rpm\n10 min 90–115 W cooldown\nObserve
+  smoothed L/R balance\; no deliberate extra left-leg force.\n\nSTRENGTH A 
+ — 30 min\n1. Supported split squat: 2 × 8/leg\; 60 s rest\; 3 s descent
+ \, bodyweight\, heel grounded.\n2. Single-leg glute bridge: 2 × 10/leg\; 
+ 45 s rest\; 2 s hold\, level pelvis.\n3. Side-lying hip abduction: 2 × 12
+ /side\; 30 s rest\; no pelvic rotation.\n4. Seated bent-knee calf isometri
+ c: 3 × 25 s/leg\; 20 s rest\; light/moderate mid-range hold\, only if cli
+ nician-approved and symptom-free.\n5. Bird dog: 2 × 8/side\; 30 s rest\; 
+ 3 s hold.\nStart unilateral exercises on left\; match reps and load on rig
+ ht. Light load\, controlled form. No extra left-side reps. Omit any exerci
+ se that reproduces calf symptoms.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w16d3-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:W16D3 | CSS swim + Run/Walk A | 95 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nSWIM — 2\,000 yd\; 65 min reserved\n
+ 400 yd warm-up: no equipment\; 1:55–2:10/100 yd\; rest 30 s.\n4 × 50 yd
+ : no equipment\; 25 yd catch-up + 25 yd normal freestyle\; rest 15 s.\n4 
+ × 100 yd: no equipment\; 1:42–1:45 each\; rest 20 s.\n4 × 100 yd: no e
+ quipment\; 1:40–1:43 each\; rest 25 s.\n4 × 100 yd: no equipment\; 1:42
+ –1:46 each\; rest 20 s.\n200 yd cooldown: no equipment\; very easy.\nNo 
+ paddles\, fins or buoy. Middle 100s RPE ~7\; slow if technique deteriorate
+ s. Rest listed after each repeat\, including last before next set.\n\nRUN/
+ WALK A — 30 min\n8 min brisk walk\n4 × (2 min easy run + 3 min walk)\n2
+  min easy walk\nTotal run: 8 min\; walk: 22 min.\nRun only with clinician 
+ approval and no symptoms during walking\, stairs or warm-up. Flat route\, 
+ easy conversational effort. Stop immediately at familiar tightness\, press
+ ure\, cramping or pain. If symptoms recur\, omit subsequent running and se
+ ek reassessment. Monitor for 24–48 h.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w16d4-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:W16D4 | Bike endurance + Strength B | 105 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nBIKE — 75 min\n10 min 100–125 W wa
+ rm-up\n15 min 130–145 W steady\n5 min 135–145 W at 80 rpm\n5 min 120
+ –130 W easy\n5 min 135–145 W at 85 rpm\n5 min 120–130 W easy\n5 min 
+ 135–145 W at 90 rpm\n15 min 130–145 W steady\n10 min 90–115 W cooldo
+ wn\nRecord average L/R balance and power for each cadence block. Stay seat
+ ed\; stop cadence experiment if unstable or symptomatic.\n\nSTRENGTH B —
+  30 min\n1. Low step-ups: 2 × 8/leg\; 45 s rest\; 10–15 cm step\, hand 
+ support\, knee tracks over foot.\n2. Supported single-leg Romanian deadlif
+ t: 2 × 8/leg\; 60 s rest\; bodyweight/light load\, level pelvis.\n3. Band
+ ed clamshell: 2 × 15/side\; 30 s rest\; hips stacked.\n4. Wall-supported 
+ tibialis raises: 2 × 12\; 30 s rest\; gentle\, heels grounded.\n5. Side p
+ lank: 2 × 25 s/side\; 30 s rest\; no torso rotation.\nStart unilateral ex
+ ercises on left\; match reps and load on right. Light load\, controlled fo
+ rm. No extra left-side reps. Omit any exercise that reproduces calf sympto
+ ms.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w16d5-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:W16D5 | Endurance swim + Easy bike | 110 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nSWIM — 2\,000 yd\; 65 min reserved\n
+ 300 yd warm-up: no equipment\; 1:55–2:10/100 yd\; rest 30 s.\n4 × 50 yd
+ : no equipment\; 25 yd fingertip drag + 25 yd freestyle\; rest 15 s.\n4 ×
+  50 yd: pull buoy\; smooth symmetrical body position\; rest 15 s.\n400 yd 
+ aerobic: no equipment\; 1:47–1:53/100 yd\; rest 30 s.\n400 yd aerobic: p
+ ull buoy\; same effort\, RPE 5–6\; rest 30 s.\n400 yd aerobic: no equipm
+ ent\; 1:47–1:53/100 yd\; rest 30 s.\n100 yd cooldown: no equipment\; ver
+ y easy.\nNo paddles or fins. Record pace and stroke count for each 400. Re
+ st after each repeat.\n\nBIKE — 45 min\n10 min 90–115 W warm-up\n25 mi
+ n 118–135 W easy aerobic\n10 min 85–110 W cooldown\nComfortable 80–9
+ 0 rpm. Stay fresh for Saturday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w16d6-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:W16D6 | Long Z2 bike | 150 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nBIKE — 150 min continuous\n15 min 10
+ 0–125 W warm-up\n40 min 125–140 W\n40 min 130–145 W\n40 min 130–15
+ 0 W\n5 min 125–140 W\n10 min 90–115 W cooldown\nMost riding 130–145 
+ W\; comfortable 80–90 rpm. No forced progression or single-leg pedaling.
+ \nFuel 50–70 g carbohydrate/hour if tolerated\; fluids and sodium accord
+ ing to sweat rate and environment.\nStop if familiar calf pressure develop
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w16d7-2026@sub60.training
+DTSTAMP:20261130T190000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:W16D7 | Aerobic swim + Run/Walk B | 90 min
+DESCRIPTION:FTP 210 W (Magene P715S). CSS 1:37.3/100 yd\; pool 25 yd. Cycli
+ ng prescribed by power\, not HR.\n\nSWIM — 2\,100 yd\; 65 min reserved\n
+ 400 yd warm-up: no equipment\; easy\; rest 30 s.\n6 × 50 yd: no equipment
+ \; 25 yd controlled catch + 25 yd smooth freestyle\; rest 15 s.\n5 × 200 
+ yd: no equipment\; 3:33–3:43 each\; rest 25 s.\n4 × 50 yd: pull buoy\; 
+ smooth RPE 4–5\; rest 20 s.\n200 yd cooldown: no equipment\; easy.\nNo p
+ addles or fins. Maintain consistent 50 yd splits and stroke quality. Rest 
+ after each repeat.\n\nRUN/WALK B — 25 min\n5 min brisk walk\n5 × (2 min
+  easy run + 1 min walk)\n5 min easy walk\nTotal run: 10 min\; walk: 15 min
+ .\nProceed only if Wednesday and following 24–48 h were symptom-free. Re
+ peat A if clinician prefers no progression (30 min instead of 25). If symp
+ toms recurred\, omit running.\nRun only with clinician approval and no sym
+ ptoms during walking\, stairs or warm-up. Flat route\, easy conversational
+  effort. Stop immediately at familiar tightness\, pressure\, cramping or p
+ ain. If symptoms recur\, omit subsequent running and seek reassessment. Mo
+ nitor for 24–48 h.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
