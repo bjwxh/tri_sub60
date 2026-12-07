@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sub60//Training Plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sub60 Week 17
+BEGIN:VEVENT
+UID:sub60-w17d1-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:W17D1 — Rest
+DESCRIPTION:Complete rest. Optional gentle mobility and comfortable walking
+ .
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w17d2-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:W17D2 — Swim + Run-walk | 95 min
+DESCRIPTION:SWIM — 2\,300 yd / approximately 55 min\nPool: 25 yd\; CSS 1:
+ 37.3/100 yd.\n400 yd warm-up\, no equipment\, 1:55–2:05/100 yd.\n6 x 50 
+ yd: 25 drill + 25 swim\, no equipment\, 15 sec rest.\n4 x 300 yd\, 30 sec 
+ rest after each:\n  #1: no equipment\, 1:45–1:52/100 yd.\n  #2: pull buo
+ y\, same RPE as #1.\n  #3–4: no equipment\, 1:45–1:52/100 yd.\n4 x 50 
+ yd\, no equipment\, 1:38–1:42/100 yd\, 20 sec rest.\n200 yd cooldown\, n
+ o equipment\, easy.\nCompare pace\, stroke count and RPE with/without buoy
+ .\n\nRUN-WALK — 40 min\n8 min brisk walking.\n8 x (2 min easy run + 1 mi
+ n walk).\n8 min walking cooldown.\nActual running: 16 min. Flat treadmill\
+ , 0–1% incline\, RPE 2–3.\nPrefer run first or separate sessions. Stop
+  if familiar calf symptoms return.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w17d3-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:W17D3 — Bike Sweet Spot + Strength A | 105 min
+DESCRIPTION:BIKE — 75 min\; FTP 210 W (Magene P715S)\n15 min warm-up: 105
+ –155 W (50–74%).\n8 min: 185–189 W (88–90%).\n5 min recovery: 115
+ –135 W (55–64%).\n8 min: 185–189 W (88–90%).\n5 min recovery: 115
+ –135 W (55–64%).\n8 min: 185–189 W (88–90%).\n21 min Z2: 140–155
+  W (67–74%).\n5 min cooldown: 100–120 W (48–57%).\nCadence 80–90 r
+ pm\; stable pelvis\, no forced left-leg loading.\n\nSTRENGTH A — 30 min\
+ nSingle-leg glute bridge: 2 x 12/side.\nSupported single-leg Romanian dead
+ lift: 2 x 8/side.\nLow step-up with slow lowering: 2 x 8/side.\nSeated ben
+ t-knee calf raise: 2 x 12/side.\nSide plank: 2 x 30 sec/side.\nRest 45–6
+ 0 sec between sets. Light calf resistance\; no failure.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w17d4-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:W17D4 — CSS Swim + Run-walk | 98 min
+DESCRIPTION:SWIM — 2\,300 yd / approximately 55 min\nPool: 25 yd\; CSS 1:
+ 37.3/100 yd.\n300 yd warm-up\, no equipment\, easy.\n8 x 50 yd\, no equipm
+ ent: odd drill\, even normal swim\; 15 sec rest.\n4 x 100 yd\, no equipmen
+ t\, 1:43–1:46 per 100 yd\, 20 sec rest.\n4 x 100 yd\, no equipment\, 1:3
+ 8–1:41\, 20 sec rest.\n4 x 100 yd\, no equipment\, 1:36–1:39\, 20 sec 
+ rest.\n2 x 50 yd\, paddles + buoy\, controlled catch\, 20 sec rest.\n2 x 5
+ 0 yd\, no equipment\, replicate catch\, 20 sec rest.\n200 yd cooldown\, no
+  equipment\, easy.\nFinal 100s near CSS\, not all-out.\n\nRUN-WALK — 43 
+ min\n8 min walking warm-up.\n10 x (2 min easy run + 1 min walk).\n5 min wa
+ lking cooldown.\nActual running: 20 min. Same easy pace as Tuesday\, RPE 2
+ –3\, incline 0–1%.\nOnly progress if Tuesday and Wednesday were sympto
+ m-free\; otherwise reduce or skip. Stop for familiar calf symptoms.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w17d5-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:W17D5 — Endurance Bike + Strength B | 90 min
+DESCRIPTION:BIKE — 60 min\; FTP 210 W\n10 min warm-up: 105–135 W (50–
+ 64%).\n8 min at 80 rpm: 145–155 W (69–74%).\n4 min recovery: 115–125
+  W (55–60%).\n8 min at 90 rpm: 145–155 W (69–74%).\n4 min recovery: 
+ 115–125 W (55–60%).\n8 min at 95 rpm: 145–155 W (69–74%).\n13 min 
+ natural cadence: 135–150 W (64–71%).\n5 min cooldown: 100–120 W (48
+ –57%).\nRecord L/R balance at 80\, 90 and 95 rpm\; do not force symmetry
+ .\n\nSTRENGTH B — 30 min\nSupported split squat: 2 x 8/side.\nSide-lying
+  hip abduction: 2 x 12/side.\nStanding straight-knee calf raise: 2 x 10/si
+ de.\nBanded lateral walk: 2 x 12 steps/direction.\nDead bug: 2 x 10/side.\
+ nSingle-leg balance: 2 x 30 sec/side.\nRest 45–60 sec between sets. Equa
+ l resistance\, less coordinated side first. No jumping or explosive moveme
+ nts.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w17d6-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:W17D6 — Long Z2 Bike | 150 min
+DESCRIPTION:BIKE — 150 min\; FTP 210 W\n20 min warm-up: 105–140 W (50
+ –67%).\n35 min endurance: 140–150 W (67–71%).\n5 min recovery: 120
+ –130 W (57–62%).\n35 min endurance: 140–155 W (67–74%).\n5 min rec
+ overy: 120–130 W (57–62%).\n35 min endurance: 140–155 W (67–74%).\
+ n15 min cooldown: 100–130 W (48–62%).\nCadence 80–90 rpm. Stay in Z2
+ \, no late surges.\nFuel: approximately 40–60 g carbohydrate/hour. No ru
+ nning afterward.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sub60-w17d7-20261207@training.local
+DTSTAMP:20261207T163300Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:W17D7 — Swim + Easy Bike + Run-walk | 145 min
+DESCRIPTION:RUN-WALK — 45 min (conditional\; preferably first)\n8 min wal
+ king warm-up.\n8 x (3 min easy run + 1 min walk).\n5 min walking cooldown.
+ \nActual running: 24 min. RPE 2–3\, incline 0–1%.\nOnly advance if pre
+ vious runs and following mornings were symptom-free. If fully comfortable 
+ but not ready to progress\, repeat 2:1. If calf fatigue\, pain or pressure
+  is present\, walk or rest instead. Stop if familiar symptoms return.\n\nS
+ WIM — 2\,200 yd / approximately 55 min\nPool: 25 yd\; CSS 1:37.3/100 yd.
+ \n400 yd warm-up\, no equipment\, easy.\n4 x 50 yd\, no equipment: 25 dril
+ l + 25 swim\, 15 sec rest.\n3 x 400 yd\, 30 sec rest after each:\n  #1: no
+  equipment\, 1:46–1:53/100 yd.\n  #2: pull buoy\, same RPE as #1.\n  #3:
+  no equipment\, 1:46–1:53/100 yd.\n4 x 50 yd\, no equipment\, 1:38–1:4
+ 3/100 yd\, 20 sec rest.\n200 yd cooldown\, no equipment\, easy.\nCompare f
+ irst and third 400 yd for pacing and technique.\n\nBIKE — 45 min OPTIONA
+ L\; FTP 210 W\n10 min warm-up: 105–125 W (50–60%).\n30 min easy endura
+ nce: 125–140 W (60–67%).\n5 min cooldown: 100–115 W (48–55%).\nCad
+ ence 80–85 rpm. Skip if fatigued.\n\nWEEK TOTAL: 11h 23m maximum\; 10h 3
+ 8m without optional bike. Swim 6\,800 yd\; bike 330 min\; run-walk 128 min
+  (60 min running maximum)\; strength 60 min.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
